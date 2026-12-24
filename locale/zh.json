@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "DeepSeek API 余额",
-    "description": "在左侧边栏底部显示当前 DeepSeek API 总余额，每 60 秒自动刷新。请在“设置 → DeepSeek API”中输入 API 密钥；DSH 会在本地保存密钥，插件只会将其发送到 api.deepseek.com/user/balance。如果未设置插件密钥，则使用 DEEPSEEK_API_KEY。余额卡片显示返回的每种货币余额，出错时会保留上次获取的值并加以标记；不显示消费历史。在 Windows 桌面版中，侧边栏折叠时会隐藏底部操作，因此该指示器仅在展开的侧边栏中可见。"
+    "description": "在左侧边栏底部显示当前 DeepSeek API 总余额，每 60 秒自动刷新。点击带 DeepSeek 标志的余额指示器会打开余额窗口，显示每种货币的可用余额、充值余额和赠金，以及“刷新”和“充值”按钮；可通过关闭按钮、点击遮罩或 Escape 关闭窗口。请在“设置 → DeepSeek API”中输入 API 密钥；DSH 会在本地保存密钥，插件只会将其发送到 api.deepseek.com/user/balance。如果未设置插件密钥，则使用 DEEPSEEK_API_KEY。设置中新增“可用余额”、“30 天消费”（根据观察到的余额变化估算，并显示今日金额）和“剩余限额”（DeepSeek API 不提供限额信息）。出错时会保留上次获取的值并加以标记。在 Windows 桌面版中，侧边栏折叠时会隐藏底部操作，因此该指示器仅在展开的侧边栏中可见。"
   }
 }

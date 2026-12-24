@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "DeepSeek API balance",
-    "description": "Shows the current DeepSeek API total balance at the bottom of the left sidebar and refreshes it every 60 seconds. Enter an API key in Settings → DeepSeek API; DSH stores the key locally and the plugin sends it only to api.deepseek.com/user/balance. If no plugin key is set, DEEPSEEK_API_KEY is used. The balance card shows every returned currency and keeps the last known value marked as stale after errors; it does not show spending history. Windows Desktop hides footer actions while the sidebar is collapsed, so the chip is visible in the expanded sidebar there."
+    "description": "Shows the current DeepSeek API total balance at the bottom of the left sidebar and refreshes it every 60 seconds. Clicking the chip with the DeepSeek logo opens a balance window with the available amount, granted and topped-up breakdown for every returned currency, plus Refresh and Top up actions; it closes via the X, mask click, or Escape. Enter an API key in Settings → DeepSeek API; DSH stores the key locally and the plugin sends it only to api.deepseek.com/user/balance. If no plugin key is set, DEEPSEEK_API_KEY is used. Settings add Available, Spending · 30 days (a local estimate from observed balance changes, with today's amount), and Limit remaining (DeepSeek API does not report a limit). After errors the last known value is kept and marked as stale. Windows Desktop hides footer actions while the sidebar is collapsed, so the chip is visible in the expanded sidebar there."
   }
 }

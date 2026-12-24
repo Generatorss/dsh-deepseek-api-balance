@@ -1,9 +1,12 @@
 {
   "name": "dsh-plugin-deepseek-api-balance",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "private": true,
   "description": "Shows the current DeepSeek API balance at the bottom of the left sidebar.",
   "type": "module",
+  "scripts": {
+    "test": "node tests/client.test.mjs && node tests/host.test.mjs && node tests/spend.test.mjs"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
