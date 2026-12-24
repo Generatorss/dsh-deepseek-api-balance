@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/Generatorss/dsh-deepseek-api-balance/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue for security problems.
+  - name: DeepSeek API documentation
+    url: https://api-docs.deepseek.com/api/get-user-balance/
+    about: Reference for GET /user/balance and its fields.
+

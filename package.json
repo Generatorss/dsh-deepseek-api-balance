@@ -1,11 +1,30 @@
 {
   "name": "dsh-plugin-deepseek-api-balance",
-  "version": "0.6.0",
-  "private": true,
-  "description": "Shows the current DeepSeek API balance at the bottom of the left sidebar.",
+  "version": "0.7.0",
+  "description": "DeepSeek API balance, spending estimate and key controls for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "Generatorss",
+  "homepage": "https://github.com/Generatorss/dsh-deepseek-api-balance#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Generatorss/dsh-deepseek-api-balance.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Generatorss/dsh-deepseek-api-balance/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-api",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "balance",
+    "i18n"
+  ],
   "type": "module",
   "scripts": {
-    "test": "node tests/client.test.mjs && node tests/host.test.mjs && node tests/spend.test.mjs"
+    "test": "node tests/client.test.mjs && node tests/host.test.mjs && node tests/spend.test.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "exports": {
     ".": "./index.js",
@@ -20,7 +39,13 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "docs/social-preview.png",
+    "docs/social-preview.svg"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.4"

@@ -6,11 +6,15 @@
 
 **A clear pulse for your DeepSeek API budget — inside DeepSeek Harness.**
 
-[![Version](https://img.shields.io/badge/version-0.6.0-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance)
+[![CI](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-0.7.0-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/releases)
 [![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--rc.4-111827?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
-[![UI languages](https://img.shields.io/badge/UI-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20FR%20%C2%B7%20ZH-6B7280?style=flat-square)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+![UI languages](https://img.shields.io/badge/UI-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20FR%20%C2%B7%20ZH-6B7280?style=flat-square)
 
 [Русский](#русский) · [English](#english) · [Deutsch](#deutsch)
+
+<img src="docs/social-preview.png" alt="DeepSeek API Balance preview" width="880">
 
 </div>
 
@@ -34,12 +38,12 @@
 
 Нужен DSH `^0.3.0-rc.4`; сборка и зависимости не требуются.
 
-**1. Через интерфейс DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.6.0` и подтвердите установку. Включите плагин, если он не включился сам.
+**1. Через интерфейс DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` и подтвердите установку. Включите плагин, если он не включился сам.
 
 **2. Через CLI.** Для профиля `desktop` (для другого профиля замените имя):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.6.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
 ```
 
 **3. Из локальной копии.**
@@ -85,7 +89,7 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 | Документация API: баланс | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Проверка: `npm test` — встроенный набор тестов Node.js, без сети и зависимостей.
+Проверка: `npm test` — встроенный набор тестов Node.js, без сети и зависимостей. Ссылки: `npm run check:links`. Лицензия: [MIT](LICENSE).
 
 ---
 
@@ -107,12 +111,12 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 
 Requires DSH `^0.3.0-rc.4`. No build step or dependencies are needed.
 
-**1. In the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.6.0` and confirm. Enable the plugin if it was not enabled automatically.
+**1. In the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` and confirm. Enable the plugin if it was not enabled automatically.
 
 **2. With the CLI.** For the `desktop` profile (replace the profile name if needed):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.6.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
 ```
 
 **3. From a local checkout.**
@@ -158,7 +162,7 @@ An existing `DEEPSEEK_API_KEY` credential in DSH is used automatically as a fall
 | API reference: balance | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Tests: `npm test` — a built-in Node.js suite with no network or dependencies.
+Tests: `npm test` — a built-in Node.js suite with no network or dependencies. Links: `npm run check:links`. License: [MIT](LICENSE).
 
 ---
 
@@ -180,12 +184,12 @@ Tests: `npm test` — a built-in Node.js suite with no network or dependencies.
 
 Erfordert DSH `^0.3.0-rc.4`. Build-Schritt und Abhängigkeiten entfallen.
 
-**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.6.0` ein und bestätigen Sie. Aktivieren Sie das Plugin, falls es nicht automatisch aktiviert wurde.
+**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` ein und bestätigen Sie. Aktivieren Sie das Plugin, falls es nicht automatisch aktiviert wurde.
 
 **2. Über die CLI.** Für das Profil `desktop` (ersetzen Sie den Profilnamen bei Bedarf):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.6.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
 ```
 
 **3. Aus einer lokalen Kopie.**
@@ -231,4 +235,4 @@ Ein bereits in DSH hinterlegter `DEEPSEEK_API_KEY` wird automatisch als Rückfal
 | API-Referenz: Guthaben | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Tests: `npm test` — integrierte Node.js-Testsuite ohne Netzwerk und Abhängigkeiten.
+Tests: `npm test` — integrierte Node.js-Testsuite ohne Netzwerk und Abhängigkeiten. Links: `npm run check:links`. Lizenz: [MIT](LICENSE).
