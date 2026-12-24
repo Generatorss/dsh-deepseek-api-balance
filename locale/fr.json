@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Solde de l’API DeepSeek",
+    "description": "Affiche le solde actuel de l’API DeepSeek dans la barre latérale gauche et l’actualise toutes les 60 secondes. Un clic sur le logo DeepSeek ouvre la fenêtre de solde avec le disponible, le crédit offert, le solde rechargé, une estimation des dépenses sur 30 jours et les dépenses du jour. Les actions Recharger, Actualiser et Se déconnecter se trouvent directement dans les paramètres. La clé API reste stockée localement dans DSH et n’est envoyée qu’à api.deepseek.com/user/balance ; DEEPSEEK_API_KEY sert de solution de repli. Les dépenses sont une estimation locale et l’API ne fournit pas de limite. Sous Windows Desktop, les actions sont masquées lorsque la barre latérale est réduite."
+  }
+}

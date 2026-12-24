@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-deepseek-api-balance",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "description": "Shows the current DeepSeek API balance at the bottom of the left sidebar.",
   "type": "module",

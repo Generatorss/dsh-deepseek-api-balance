@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek-API-Guthaben",
+    "description": "Zeigt das aktuelle Guthaben der DeepSeek-API in der linken Seitenleiste und aktualisiert es alle 60 Sekunden. Ein Klick auf das DeepSeek-Logo öffnet das Guthabenfenster mit verfügbarem, Bonus- und aufgeladenem Guthaben, einer 30-Tage-Verbrauchsschätzung und dem heutigen Verbrauch. Die Aktionen Aufladen, Aktualisieren und Abmelden liegen direkt in den Einstellungen. Der API-Schlüssel bleibt lokal in DSH und wird nur an api.deepseek.com/user/balance gesendet; alternativ gilt DEEPSEEK_API_KEY. Der Verbrauch ist eine lokale Schätzung, ein Limit meldet die API nicht. Unter Windows Desktop sind die Aktionen bei eingeklappter Seitenleiste ausgeblendet."
+  }
+}

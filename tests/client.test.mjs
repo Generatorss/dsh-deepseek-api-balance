@@ -683,25 +683,36 @@ test('locale keys, DeepSeek mark and critical CSS rules stay intact', () => {
   }
   const en = keysBetween('      en: {', '      ru: {');
   const ru = keysBetween('      ru: {', '      zh: {');
-  const zh = new Set(
-    [
-      ...source
-        .slice(source.indexOf('      zh: {'))
-        .matchAll(/^\s{8}([A-Za-z][A-Za-z0-9_]*):/gm),
-    ].map((match) => match[1]),
-  );
+  const zh = keysBetween('      zh: {', '      de: {');
+  const de = keysBetween('      de: {', '      fr: {');
+  const fr = keysBetween('      fr: {', '    };');
   const used = new Set(
     [...source.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)].map((match) => match[1]),
   );
   for (const key of ['saved', 'removed', 'available', 'total', 'toppedUp']) {
     used.add(key);
   }
-  for (const [name, locale] of Object.entries({ en, ru, zh })) {
+  for (const [name, locale] of Object.entries({ en, ru, zh, de, fr })) {
     const missing = [...used].filter((key) => !locale.has(key));
     assert.deepEqual(missing, [], `${name} is missing translations`);
   }
   for (const key of ['signIn', 'signOut', 'topUp', 'spentLabel', 'spendNoData']) {
-    assert.ok(en.has(key) && ru.has(key) && zh.has(key), `${key} exists in every locale`);
+    assert.ok(
+      en.has(key) && ru.has(key) && zh.has(key) && de.has(key) && fr.has(key),
+      `${key} exists in every locale`,
+    );
+  }
+  const localeMeta = {
+    en: 'DeepSeek API balance',
+    de: 'DeepSeek-API-Guthaben',
+    fr: 'Solde de l’API DeepSeek',
+  };
+  for (const name of ['en', 'ru', 'zh', 'de', 'fr']) {
+    const file = path.join(ROOT, 'locale', `${name}.json`);
+    assert.ok(fs.existsSync(file), `locale/${name}.json exists`);
+    const meta = JSON.parse(fs.readFileSync(file, 'utf8')).meta;
+    assert.ok(meta.title && meta.description, `locale/${name}.json has display metadata`);
+    if (localeMeta[name]) assert.equal(meta.title, localeMeta[name]);
   }
 
   const logo = source.match(/const DSB_LOGO_PATH = '([^']+)';/);
@@ -736,4 +747,15 @@ test('locale keys, DeepSeek mark and critical CSS rules stay intact', () => {
       assert.ok(fs.existsSync(path.join(ROOT, exportPath)), `${exportPath} exists`);
     }
   }
+
+  const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
+  for (const heading of ['## Русский', '## English', '## Deutsch']) {
+    assert.ok(readme.includes(heading), `README contains ${heading}`);
+  }
+  assert.ok(readme.includes(`github:Generatorss/dsh-deepseek-api-balance#v${pkg.version}`));
+  assert.equal(
+    (readme.match(/^```/gm) || []).length % 2,
+    0,
+    'README code fences are balanced',
+  );
 });
