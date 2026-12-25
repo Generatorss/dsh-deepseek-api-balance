@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.7.1] — 2026-12-25
+
+### Added
+
+- Real screenshots of the sidebar indicator, balance window and settings page
+  in the README.
+- npm publication and one-command installation from the npm registry.
+
+### Changed
+
+- README shows the npm version badge and all icons and screenshots are packaged
+  with the npm tarball.
+
 ## [0.7.0] — 2026-12-24
 
 ### Added
@@ -83,4 +96,3 @@ All notable changes to this project are documented here. The format follows
 - DeepSeek API key storage in the DSH credential store with shared
   `DEEPSEEK_API_KEY` fallback.
 - Manual and automatic balance refresh every 60 seconds.
-

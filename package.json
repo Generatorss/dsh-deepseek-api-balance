@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-deepseek-api-balance",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "DeepSeek API balance, spending estimate and key controls for DeepSeek Harness.",
   "license": "MIT",
   "author": "Generatorss",
@@ -45,7 +45,8 @@
     "SECURITY.md",
     "CONTRIBUTING.md",
     "docs/social-preview.png",
-    "docs/social-preview.svg"
+    "docs/social-preview.svg",
+    "docs/screenshots/*.png"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.4"

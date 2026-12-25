@@ -7,7 +7,8 @@
 **A clear pulse for your DeepSeek API budget — inside DeepSeek Harness.**
 
 [![CI](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/version-0.7.0-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/releases)
+[![npm](https://img.shields.io/npm/v/dsh-plugin-deepseek-api-balance?style=flat-square)](https://www.npmjs.com/package/dsh-plugin-deepseek-api-balance)
+[![Version](https://img.shields.io/badge/version-0.7.1-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/releases)
 [![DSH](https://img.shields.io/badge/DSH-%5E0.3.0--rc.4-111827?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 ![UI languages](https://img.shields.io/badge/UI-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20FR%20%C2%B7%20ZH-6B7280?style=flat-square)
@@ -17,6 +18,22 @@
 <img src="docs/social-preview.png" alt="DeepSeek API Balance preview" width="880">
 
 </div>
+
+---
+
+## Interface
+
+**Sidebar indicator**
+
+![DeepSeek API balance in the sidebar](docs/screenshots/sidebar.png)
+
+**Balance window**
+
+![DeepSeek API balance window](docs/screenshots/balance-window.png)
+
+**Settings → DeepSeek API**
+
+![DeepSeek API settings page](docs/screenshots/settings.png)
 
 ---
 
@@ -38,15 +55,21 @@
 
 Нужен DSH `^0.3.0-rc.4`; сборка и зависимости не требуются.
 
-**1. Через интерфейс DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` и подтвердите установку. Включите плагин, если он не включился сам.
+**1. Через интерфейс DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.7.1` и подтвердите установку. Включите плагин, если он не включился сам.
 
 **2. Через CLI.** Для профиля `desktop` (для другого профиля замените имя):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.1
 ```
 
-**3. Из локальной копии.**
+**3. Из npm.**
+
+```sh
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.7.1
+```
+
+**4. Из локальной копии.**
 
 ```sh
 git clone https://github.com/Generatorss/dsh-deepseek-api-balance.git
@@ -111,15 +134,21 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 
 Requires DSH `^0.3.0-rc.4`. No build step or dependencies are needed.
 
-**1. In the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` and confirm. Enable the plugin if it was not enabled automatically.
+**1. In the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.7.1` and confirm. Enable the plugin if it was not enabled automatically.
 
 **2. With the CLI.** For the `desktop` profile (replace the profile name if needed):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.1
 ```
 
-**3. From a local checkout.**
+**3. From npm.**
+
+```sh
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.7.1
+```
+
+**4. From a local checkout.**
 
 ```sh
 git clone https://github.com/Generatorss/dsh-deepseek-api-balance.git
@@ -184,15 +213,21 @@ Tests: `npm test` — a built-in Node.js suite with no network or dependencies. 
 
 Erfordert DSH `^0.3.0-rc.4`. Build-Schritt und Abhängigkeiten entfallen.
 
-**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.7.0` ein und bestätigen Sie. Aktivieren Sie das Plugin, falls es nicht automatisch aktiviert wurde.
+**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.7.1` ein und bestätigen Sie. Aktivieren Sie das Plugin, falls es nicht automatisch aktiviert wurde.
 
 **2. Über die CLI.** Für das Profil `desktop` (ersetzen Sie den Profilnamen bei Bedarf):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.7.1
 ```
 
-**3. Aus einer lokalen Kopie.**
+**3. Aus npm.**
+
+```sh
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.7.1
+```
+
+**4. Aus einer lokalen Kopie.**
 
 ```sh
 git clone https://github.com/Generatorss/dsh-deepseek-api-balance.git

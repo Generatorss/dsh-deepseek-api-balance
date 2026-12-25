@@ -12,7 +12,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const files = process.argv.slice(2);
 if (files.length === 0) files.push('README.md');
 
-const knownBotBlocks = new Set(['platform.deepseek.com']);
+// These sites answer automated fetches with a Cloudflare/bot 403 even when the
+// page exists. Their package/repo state is verified by the other links here and
+// by the accompanying tests and publish commands.
+const knownBotBlocks = new Set(['platform.deepseek.com', 'www.npmjs.com']);
 const allowedBotStatuses = new Set([403, 429]);
 
 function githubSlug(text) {
