@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.7.2] — 2026-12-25
+
+### Changed
+
+- Proofread and polished the Russian, English and German README prose for
+  spelling, grammar and natural phrasing.
+- Published the refreshed documentation to npm.
+
 ## [0.7.1] — 2026-12-25
 
 ### Added
