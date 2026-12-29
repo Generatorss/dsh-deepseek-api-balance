@@ -12,14 +12,14 @@ body:
     id: version
     attributes:
       label: Plugin version
-      placeholder: "0.7.0"
+      placeholder: "0.8.1"
     validations:
       required: true
   - type: input
     id: dsh
     attributes:
       label: DSH version and profile
-      placeholder: "0.3.0-rc.4, desktop"
+      placeholder: "0.4.0-rc.1, desktop"
     validations:
       required: true
   - type: input
@@ -64,4 +64,3 @@ body:
           required: true
         - label: This is not a security report (security issues go through SECURITY.md).
           required: true
-

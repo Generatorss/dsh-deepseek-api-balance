@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.svg" alt="DeepSeek API Balance" width="104" height="104">
+<img src="https://raw.githubusercontent.com/Generatorss/dsh-deepseek-api-balance/main/icon.svg" alt="DeepSeek API Balance" width="104" height="104">
 
 # DeepSeek API Balance
 
@@ -8,14 +8,14 @@
 
 [![CI](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Generatorss/dsh-deepseek-api-balance/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/dsh-plugin-deepseek-api-balance?style=flat-square)](https://www.npmjs.com/package/dsh-plugin-deepseek-api-balance)
-[![Version](https://img.shields.io/badge/version-0.8.0-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/releases)
+[![Version](https://img.shields.io/badge/version-0.8.1-4D6BFE?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/releases)
 [![DSH](https://img.shields.io/badge/DSH-0.3.x%20%7C%200.4.x-111827?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Generatorss/dsh-deepseek-api-balance/blob/main/LICENSE)
 ![UI languages](https://img.shields.io/badge/UI-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20FR%20%C2%B7%20ZH-6B7280?style=flat-square)
 
 [Русский](#русский) · [English](#english) · [Deutsch](#deutsch)
 
-<img src="docs/social-preview.png" alt="DeepSeek API Balance preview" width="880">
+<img src="https://raw.githubusercontent.com/Generatorss/dsh-deepseek-api-balance/main/docs/social-preview.png" alt="DeepSeek API Balance preview" width="880">
 
 </div>
 
@@ -25,15 +25,15 @@
 
 **Sidebar indicator**
 
-![DeepSeek API balance in the sidebar](docs/screenshots/sidebar.png)
+![DeepSeek API balance in the sidebar](https://raw.githubusercontent.com/Generatorss/dsh-deepseek-api-balance/main/docs/screenshots/sidebar.png)
 
 **Balance window**
 
-![DeepSeek API balance window](docs/screenshots/balance-window.png)
+![DeepSeek API balance window](https://raw.githubusercontent.com/Generatorss/dsh-deepseek-api-balance/main/docs/screenshots/balance-window.png)
 
 **Settings → DeepSeek API**
 
-![DeepSeek API settings page](docs/screenshots/settings.png)
+![DeepSeek API settings page](https://raw.githubusercontent.com/Generatorss/dsh-deepseek-api-balance/main/docs/screenshots/settings.png)
 
 ---
 
@@ -55,18 +55,18 @@
 
 Поддерживаются DSH `^0.3.0-rc.4` и `^0.4.0-rc.1` (включая обновление до 0.4). Сборка и зависимости не требуются.
 
-**1. В интерфейсе DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.8.0` и подтвердите установку. Если плагин не включился автоматически, включите его вручную.
+**1. В интерфейсе DSH.** Откройте **Плагины → Добавить плагин**, вставьте `github:Generatorss/dsh-deepseek-api-balance#v0.8.1` и подтвердите установку. Если плагин не включился автоматически, включите его вручную.
 
 **2. Через CLI.** Для профиля `desktop` (для другого профиля подставьте его имя):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.1
 ```
 
 **3. Из npm.**
 
 ```sh
-dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.0
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.1
 ```
 
 **4. Из локальной копии.**
@@ -88,10 +88,8 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 
 ### Правила и предостережения
 
-> [!IMPORTANT]
 > **«Расход» — оценка, а не официальная выписка DeepSeek.** Плагин суммирует снижения общего баланса между последовательными проверками за последние 30 дней. Учитываются только проверки, сделанные во время работы плагина: с интервалом не более 15 минут и в пределах одних локальных суток. После долгого перерыва или наступления новых суток отсчёт начинается заново. Первая проверка показывает «—». Пополнения расходом не считаются. Сверяйте точные суммы в [DeepSeek Platform → Usage](https://platform.deepseek.com/usage).
 
-> [!NOTE]
 > **Вместо остатка лимита отображается «—».** `GET /user/balance` не возвращает лимиты. Месячные лимиты проектов задаются в DeepSeek Platform, но через API-ключ недоступны.
 
 - **«Выйти» не отзывает ключ.** Кнопка удаляет только ключ, сохранённый плагином. Она не аннулирует ключ в DeepSeek и не завершает сеанс в веб-кабинете Platform. Если задан общий `DEEPSEEK_API_KEY`, плагин продолжит работать с ним.
@@ -112,7 +110,7 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 | Документация API: баланс | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Тесты: `npm test` — встроенный набор тестов Node.js, без сети и зависимостей. Проверка ссылок: `npm run check:links`. Лицензия: [MIT](LICENSE).
+Тесты: `npm test` — встроенный набор тестов Node.js, без сети и зависимостей. Проверка ссылок: `npm run check:links`. Лицензия: [MIT](https://github.com/Generatorss/dsh-deepseek-api-balance/blob/main/LICENSE).
 
 ---
 
@@ -134,18 +132,18 @@ dsh plugin --profile desktop add ./dsh-deepseek-api-balance
 
 Supports DSH `^0.3.0-rc.4` and `^0.4.0-rc.1`, including the 0.4 update. No build step or dependencies are needed.
 
-**1. From the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.8.0` and confirm. If the plugin was not enabled automatically, enable it manually.
+**1. From the DSH interface.** Open **Plugins → Add plugin**, paste `github:Generatorss/dsh-deepseek-api-balance#v0.8.1` and confirm. If the plugin was not enabled automatically, enable it manually.
 
 **2. From the CLI.** For the `desktop` profile (replace the profile name if needed):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.1
 ```
 
 **3. From npm.**
 
 ```sh
-dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.0
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.1
 ```
 
 **4. From a local checkout.**
@@ -167,10 +165,8 @@ If DSH already has a `DEEPSEEK_API_KEY` credential, no separate key is needed �
 
 ### Rules and cautions
 
-> [!IMPORTANT]
 > **“Spending” is an estimate, not official DeepSeek billing data.** The plugin adds up every decrease in the total balance between consecutive checks over the last 30 days. Only checks taken while the plugin is running — at most 15 minutes apart and within the same local day — are counted. After a long gap or at the start of a new day, counting starts from a fresh baseline. The first check shows “—”. Top-ups are not counted. For exact figures, see [DeepSeek Platform → Usage](https://platform.deepseek.com/usage).
 
-> [!NOTE]
 > **“Limit remaining” is shown as “—”.** The balance endpoint does not report spending limits. Monthly project limits can be set in DeepSeek Platform, but they are not visible through an API key.
 
 - **“Sign out” does not revoke the key.** It removes only the key stored by this plugin; it neither revokes the key at DeepSeek nor signs you out of the Platform. A shared `DEEPSEEK_API_KEY` remains active as a fallback.
@@ -191,7 +187,7 @@ If DSH already has a `DEEPSEEK_API_KEY` credential, no separate key is needed �
 | API reference: balance | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Tests: `npm test` — a built-in Node.js suite with no network or dependencies. Link check: `npm run check:links`. License: [MIT](LICENSE).
+Tests: `npm test` — a built-in Node.js suite with no network or dependencies. Link check: `npm run check:links`. License: [MIT](https://github.com/Generatorss/dsh-deepseek-api-balance/blob/main/LICENSE).
 
 ---
 
@@ -213,18 +209,18 @@ Tests: `npm test` — a built-in Node.js suite with no network or dependencies. 
 
 Unterstützt DSH `^0.3.0-rc.4` und `^0.4.0-rc.1` (einschließlich des 0.4-Updates). Es sind weder ein Build-Schritt noch Abhängigkeiten nötig.
 
-**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.8.0` ein und bestätigen Sie. Wird das Plugin nicht automatisch aktiviert, aktivieren Sie es von Hand.
+**1. In der DSH-Oberfläche.** Öffnen Sie **Plugins → Plugin hinzufügen**, fügen Sie `github:Generatorss/dsh-deepseek-api-balance#v0.8.1` ein und bestätigen Sie. Wird das Plugin nicht automatisch aktiviert, aktivieren Sie es von Hand.
 
 **2. Über die CLI.** Für das Profil `desktop` (ersetzen Sie den Profilnamen bei Bedarf):
 
 ```sh
-dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.0
+dsh plugin --profile desktop add github:Generatorss/dsh-deepseek-api-balance#v0.8.1
 ```
 
 **3. Aus npm.**
 
 ```sh
-dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.0
+dsh plugin --profile desktop add dsh-plugin-deepseek-api-balance@0.8.1
 ```
 
 **4. Aus einer lokalen Kopie.**
@@ -246,10 +242,8 @@ Als Ausweichlösung nutzt das Plugin automatisch einen bereits in DSH hinterlegt
 
 ### Regeln und Hinweise
 
-> [!IMPORTANT]
 > **„Verbrauch“ ist eine Schätzung, keine offizielle Abrechnung von DeepSeek.** Das Plugin summiert alle Rückgänge des Gesamtguthabens zwischen aufeinanderfolgenden Prüfungen der letzten 30 Tage. Gezählt werden nur Prüfungen, die während der Laufzeit des Plugins stattfinden – im Abstand von höchstens 15 Minuten und innerhalb desselben lokalen Tages. Nach einer langen Pause oder zu Beginn eines neuen Tages beginnt die Zählung mit einer neuen Vergleichsbasis. Die erste Prüfung zeigt „—“ an. Aufladungen zählen nicht als Verbrauch. Genaue Werte finden Sie unter [DeepSeek Platform → Usage](https://platform.deepseek.com/usage).
 
-> [!NOTE]
 > **„Verbleibendes Limit“ wird als „—“ angezeigt.** `GET /user/balance` meldet keine Limits. Monatliche Projektlimits können in DeepSeek Platform festgelegt werden, sind aber über einen API-Schlüssel nicht sichtbar.
 
 - **„Abmelden“ widerruft den Schlüssel nicht.** Die Schaltfläche löscht nur den in diesem Plugin gespeicherten Schlüssel. Sie widerruft ihn nicht bei DeepSeek und meldet Sie nicht von der Platform ab. Ein gemeinsamer `DEEPSEEK_API_KEY` bleibt als Rückfalloption aktiv.
@@ -270,4 +264,4 @@ Als Ausweichlösung nutzt das Plugin automatisch einen bereits in DSH hinterlegt
 | API-Referenz: Guthaben | [GET /user/balance](https://api-docs.deepseek.com/api/get-user-balance/) |
 | DeepSeek Harness | [github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 
-Tests: `npm test` — integrierte Node.js-Testsuite ohne Netzwerk und Abhängigkeiten. Linkprüfung: `npm run check:links`. Lizenz: [MIT](LICENSE).
+Tests: `npm test` — integrierte Node.js-Testsuite ohne Netzwerk und Abhängigkeiten. Linkprüfung: `npm run check:links`. Lizenz: [MIT](https://github.com/Generatorss/dsh-deepseek-api-balance/blob/main/LICENSE).

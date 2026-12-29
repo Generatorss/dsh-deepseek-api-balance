@@ -5,8 +5,8 @@ Thank you for helping improve **DeepSeek API Balance**.
 ## Development
 
 The plugin has no build step and no runtime dependencies. Node.js 22 or newer
-is needed for the test suite; DSH `^0.3.0-rc.4` is needed for a live manual
-check.
+is needed for the test suite; DSH `^0.3.0-rc.4` or `^0.4.0-rc.1` is needed
+for a live manual check.
 
 ```sh
 git clone https://github.com/Generatorss/dsh-deepseek-api-balance.git
@@ -45,4 +45,3 @@ agree that your changes are released under the repository's MIT license.
 
 Security issues must go through the private process in [SECURITY.md](SECURITY.md),
 not through a public issue.
-

@@ -758,4 +758,12 @@ test('locale keys, DeepSeek mark and critical CSS rules stay intact', () => {
     0,
     'README code fences are balanced',
   );
+  const relativeTargets = [
+    ...readme.matchAll(/\]\((?!https?:\/\/|#)([^)\s]+)\)|src="(?!https?:\/\/)([^"]+)"/g),
+  ].map((match) => match[1] || match[2]);
+  assert.deepEqual(
+    relativeTargets,
+    [],
+    'README has no repository-relative links or images, which break on npm',
+  );
 });

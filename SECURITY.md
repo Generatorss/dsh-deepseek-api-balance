@@ -3,7 +3,7 @@
 ## Supported versions
 
 The latest published version of **DeepSeek API Balance** receives security
-fixes. The current line is `0.7.x`.
+fixes. The current line is `0.8.x`.
 
 ## Reporting a vulnerability
 
@@ -27,4 +27,3 @@ In scope: the plugin's credential handling, the local spending ledger, the
 
 Out of scope: vulnerabilities in DeepSeek Harness itself, the DeepSeek API
 service or the DeepSeek Platform. Report those to their respective owners.
-

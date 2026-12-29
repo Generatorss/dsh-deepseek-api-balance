@@ -4,11 +4,22 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.8.1] — 2026-12-29
+
+### Changed
+
+- README images and links now use absolute URLs, so screenshots and the license
+  link work on npm as well as on GitHub.
+- Notes in the README use plain quotations instead of GitHub-only alert blocks,
+  keeping the text readable on every publication.
+- Security policy, contributing guide and issue forms updated for the `0.8.x`
+  line and DSH `0.4.0-rc.1`.
+
 ## [0.8.0] — 2026-12-29
 
-### Added
+### Changed
 
-- Compatibility with DeepSeek Harness `0.4.0-rc.1`; the declared range is now
+- Added compatibility with DeepSeek Harness `0.4.0-rc.1`; the declared range is now
   `^0.3.0-rc.4 || ^0.4.0-rc.1`.
 
 ### Fixed
