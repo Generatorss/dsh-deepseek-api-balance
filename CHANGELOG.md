@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.8.0] — 2026-12-29
+
+### Added
+
+- Compatibility with DeepSeek Harness `0.4.0-rc.1`; the declared range is now
+  `^0.3.0-rc.4 || ^0.4.0-rc.1`.
+
+### Fixed
+
+- The plugin is no longer skipped as `incompatible-version` after a DSH update.
+
 ## [0.7.2] — 2026-12-25
 
 ### Changed
